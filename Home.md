@@ -1,1 +1,1 @@
-Welcome to the htmleditor wiki!
+Click on "Documentation" on the right --->
